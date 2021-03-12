@@ -57,7 +57,7 @@ Intron mean size (bp)             155.22   149.45
 ## 10) Run mikado compare to to see how well the EVM models match the reference annotation
 `mikado compare -r Inputs/Ref_Annotation/Athaliana_447_Araport11.gene_exons.regionA.gtf -p Chr3/evm.out.gff3 -o mikado_compare.evm`
 
-## 11) Repeat but resting the comparison to just CDS features
+## 11) Repeat but limiting the comparison to just CDS features
 `mikado compare -r Inputs/Ref_Annotation/Athaliana_447_Araport11.gene_exons.regionA.gtf -p Chr3/evm.out.gff3 -eu -o mikado_compare_eu.evm`
 
 ## Add UTRs and splice variaints using Mikado

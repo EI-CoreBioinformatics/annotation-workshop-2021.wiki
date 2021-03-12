@@ -1,3 +1,17 @@
+# Busco brassicales_odb10 data
+
+Backup location:
+```
+/opt/data/brassicales_odb10.2019-11-20.tar.gz
+```
+
+To copy to `/home/train/data` folder:
+```
+$ cp -a /opt/data/brassicales_odb10.2019-11-20.tar.gz .
+$ tar -zxf brassicales_odb10.2019-11-20.tar.gz 
+```
+
+
 # Evidence modeler data
 
 Backup location:

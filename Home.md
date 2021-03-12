@@ -157,5 +157,10 @@ Intron mean size (bp)             155.22   149.45   153.11
 5'UTR mean size (bp)              250.33   0.00     212.05
 3'UTR mean size (bp)              267.10   0.00     268.58
 ```
-## After the above commands to cleanup i.e. return to only the original files "rm -rf -v !("Inputs"|"Scripts"|"commands.txt"|"Example_output")"
+## After the above commands to cleanup i.e. return to only the original files.
+**IMPORTANT**: Before deleting, please make sure that you are in the `EVM` folder under `/home/{user}/Annotation_workshop/EVM`. Otherwise, other data files will be deleted
+
+```
+rm -rf -v !("Inputs"|"Scripts"|"commands.txt"|"Example_output")
+```
 

@@ -6,7 +6,7 @@ Welcome to the annotation-workshop-preparation wiki!
 ## 1) Partition the EVM inputs
 `partition_EVM_inputs.pl --genome Inputs/Reference/Athaliana_447_TAIR10_Chr3_clean.fa --gene_predictions Inputs/Models/gene_models_list_A.gff3 --protein_alignments Inputs/Evidence/protein_alignments.gff3 --transcript_alignments Inputs/Evidence/transcript_alignments.gff3 --segmentSize 500000 --overlapSize 50000 --partition_listing partitions_list.out`
 
-## 2) Extract just the partions taht contain genes in our example region
+## 2) Extract just the partitions that contain genes in our example region
 `grep "Chr3_900001-1400000\|Chr3_1350001-1850000" partitions_list.out > my_partitions_list.out`
 
 ## 3) Create the EVM commands file
@@ -157,5 +157,5 @@ Intron mean size (bp)             155.22   149.45   153.11
 5'UTR mean size (bp)              250.33   0.00     212.05
 3'UTR mean size (bp)              267.10   0.00     268.58
 ```
-## After the above commands to cleanup i.e. return to only the original files "rm -rf -v !("Inputs"|"Scripts"|"commands.txt")"
+## After the above commands to cleanup i.e. return to only the original files "rm -rf -v !("Inputs"|"Scripts"|"commands.txt"|"Example_output")"
 

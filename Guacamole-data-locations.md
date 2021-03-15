@@ -1,16 +1,15 @@
-# Busco brassicales_odb10 data
+# Minos data
 
 Backup location:
 ```
-/opt/data/brassicales_odb10.2019-11-20.tar.gz
+/opt/data/Minos.tar.gz*
 ```
 
-To copy to `/home/train/data` folder:
+To copy to `Annotation_workshop` folder:
 ```
-$ cp -a /opt/data/brassicales_odb10.2019-11-20.tar.gz .
-$ tar -zxf brassicales_odb10.2019-11-20.tar.gz 
+$ cp -a /opt/data/Minos.tar.gz* .
+$ tar -zxf Minos.tar.gz 
 ```
-
 
 # Evidence modeler data
 
@@ -23,4 +22,17 @@ To copy to `Annotation_workshop` folder:
 ```
 $ cp -a /opt/data/EVM.tar.gz* .
 $ tar -zxf EVM.tar.gz 
+```
+
+# Busco brassicales_odb10 data
+
+Backup location:
+```
+/opt/data/brassicales_odb10.2019-11-20.tar.gz
+```
+
+To copy to `/home/train/data` folder:
+```
+$ cp -a /opt/data/brassicales_odb10.2019-11-20.tar.gz .
+$ tar -zxf brassicales_odb10.2019-11-20.tar.gz 
 ```

@@ -1,5 +1,8 @@
 Welcome to the annotation-workshop-preparation wiki!
 
+[Transcriptome assembly commands](https://github.com/EI-CoreBioinformatics/annotation-workshop-preparation/wiki/Transcript-assembly-commands)
+
+[Mikado commands](https://github.com/EI-CoreBioinformatics/annotation-workshop-preparation/wiki/Mikado-commands)
 
 [Minos commands](https://github.com/EI-CoreBioinformatics/annotation-workshop-preparation/wiki/Minos)
 

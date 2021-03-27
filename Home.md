@@ -1,4 +1,6 @@
-Welcome to the annotation-workshop-preparation wiki!
+Welcome to the Ealham Institute (EI) Genome Annotation Workshop 2021 wiki!
+
+Test data download location: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4638952.svg)](https://doi.org/10.5281/zenodo.4638952)
 
 [Transcriptome assembly commands](https://github.com/EI-CoreBioinformatics/annotation-workshop-preparation/wiki/Transcript-assembly-commands)
 

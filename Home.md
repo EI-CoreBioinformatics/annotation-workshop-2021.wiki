@@ -2,12 +2,14 @@ Welcome to the Earlham Institute (EI) Genome Annotation Workshop 2021 wiki!
 
 Test data download location: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4638952.svg)](https://doi.org/10.5281/zenodo.4638952)
 
-[Transcriptome assembly commands](https://github.com/EI-CoreBioinformatics/annotation-workshop-preparation/wiki/Transcript-assembly-commands)
+[Transcriptome assembly commands](https://github.com/EI-CoreBioinformatics/annotation-workshop-2021/wiki/Transcript-assembly-commands)
 
-[Mikado commands](https://github.com/EI-CoreBioinformatics/annotation-workshop-preparation/wiki/Mikado-commands)
+[Mikado commands](https://github.com/EI-CoreBioinformatics/annotation-workshop-2021/wiki/Mikado-commands)
 
-[Minos commands](https://github.com/EI-CoreBioinformatics/annotation-workshop-preparation/wiki/Minos)
+[Minos commands](https://github.com/EI-CoreBioinformatics/annotation-workshop-2021/wiki/Minos)
 
-[EVidenceModeler-(EVM) commands](https://github.com/EI-CoreBioinformatics/annotation-workshop-preparation/wiki/EVidenceModeler-(EVM))
+[EVidenceModeler-(EVM) commands](https://github.com/EI-CoreBioinformatics/annotation-workshop-2021/wiki/EVidenceModeler-(EVM))
 
-[Workshop data locations](https://github.com/EI-CoreBioinformatics/annotation-workshop-preparation/wiki/Guacamole-data-locations)
+[Annotation Web Apollo browser](https://github.com/EI-CoreBioinformatics/annotation-workshop-2021/wiki/Annotation-Web-Apollo-browser)
+
+[Workshop data locations](https://github.com/EI-CoreBioinformatics/annotation-workshop-2021/wiki/Guacamole-data-locations)

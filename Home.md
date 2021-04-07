@@ -1,4 +1,4 @@
-Welcome to the Ealham Institute (EI) Genome Annotation Workshop 2021 wiki!
+Welcome to the Earlham Institute (EI) Genome Annotation Workshop 2021 wiki!
 
 Test data download location: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4638952.svg)](https://doi.org/10.5281/zenodo.4638952)
 

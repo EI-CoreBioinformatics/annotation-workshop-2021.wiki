@@ -11,7 +11,7 @@
 
 # Prepare files for loading to the Web Apollo browser
 
-**Note**:
+**Before you begin**:
 
 For both Mikado and Minos commands below, please make sure we change **user=ga1** to your username. For example, if your username is **ga25**, please change **user=ga1** to **user=ga25** for both commands.
 

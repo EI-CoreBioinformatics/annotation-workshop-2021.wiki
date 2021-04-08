@@ -13,14 +13,14 @@
 
 **Note**:
 
-For both Mikado and Mikado commands below, please make sure we change **user=ga1** to your username, for example, if your username is **ga25**, please change **user=ga1** to **user=ga25** for both commands.
+For both Mikado and Minos commands below, please make sure we change **user=ga1** to your username. For example, if your username is **ga25**, please change **user=ga1** to **user=ga25** for both commands.
 
 Password will be provided during the training session.
 
 ## Mikado output
 ```
 # From your Mikado output directory
-
+cd mikado_output
 user=ga1 && scp mikado.loci.gff3 train@10.0.152.172:/home/train/Annotation_workshop/WebApollo/Mikado/${user}.mikado.loci.gff3
 ...
 ...(after entering the password, you should see similar as below)
@@ -29,7 +29,7 @@ train@10.0.152.172's password:
 mikado.loci.gff3                                100%  327KB 326.9KB/s   00:00 
 ```
 
-## Minos
+## Minos output
 ```
 # From your Minos output directory
 cd minos_output/results

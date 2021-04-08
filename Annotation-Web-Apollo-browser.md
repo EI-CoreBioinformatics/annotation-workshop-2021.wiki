@@ -8,4 +8,36 @@
 
 ### Example region A (reference annotation + predicted genes) - [click here](http://apollo.tgac.ac.uk/Workshop_2021/jbrowse/?loc=Chr3%3A1050391..1128224&tracks=DNA%2CAnnotations%2Cregion%2CAthaliana_447_Araport11%2CMinos_list_A%2CEVM-Mikado%2CBraker%2CMaker%2Cfunannotate%2CBrapaFPsc.liftoff%2CCgrandiflora.liftoff%2CCrubella.liftoff%2Creat_xspecies_wport_wex_wutr.loci%2Creat_mikado_all.loci.str-sca&highlight=)
 
+
+# Prepare files for loading to the Web Apollo browser
+
+**Note**:
+
+For both Mikado and Mikado commands below, please make sure we change **user=ga1** to your username, for example, if your username is **ga25**, please change **user=ga1** to **user=ga25** for both commands.
+
+Password will be provided during the training session.
+
+## Mikado output
+```
+# From your Mikado output directory
+
+user=ga1 && scp mikado.loci.gff3 train@10.0.152.172:/home/train/Annotation_workshop/WebApollo/Mikado/${user}.mikado.loci.gff3
+...
+...(after entering the password, you should see similar as below)
+...
+train@10.0.152.172's password:
+mikado.loci.gff3                                100%  327KB 326.9KB/s   00:00 
+```
+
+## Minos
+```
+# From your Minos output directory
+cd minos_output/results
+user=ga1 && scp ARATH3702_EIv1.0.release.browser.gff3  train@10.0.152.172:/home/train/Annotation_workshop/WebApollo/Minos/${user}.ARATH3702_EIv1.0.release.browser.gff3
+...
+...(after entering the password, you should see similar as below)
+...
+train@10.0.152.172's password:
+ARATH3702_EIv1.0.release.browser.gff3           100%  396KB 396.0KB/s   00:00 
+```
  

@@ -24,7 +24,7 @@ Password will be provided during the training session.
 # From your Mikado output directory
 
 cd mikado_output
-user_run=ga1_run1 && scp mikado.loci.gff3 train@10.0.152.172:/home/train/Annotation_workshop/WebApollo/Mikado/${user}.mikado.loci.gff3
+user_run=ga1_run1 && scp mikado.loci.gff3 train@10.0.152.172:/home/train/Annotation_workshop/WebApollo/Mikado/${user_run}.mikado.loci.gff3
 ...
 ...(after entering the password, you should see similar as below)
 ...
@@ -37,7 +37,7 @@ mikado.loci.gff3                                100%  327KB 326.9KB/s   00:00
 # From your Minos output directory
 
 cd minos_output/results
-user_run=ga1_run1 && scp ARATH3702_EIv1.0.release.browser.gff3  train@10.0.152.172:/home/train/Annotation_workshop/WebApollo/Minos/${user}.ARATH3702_EIv1.0.release.browser.gff3
+user_run=ga1_run1 && scp ARATH3702_EIv1.0.release.browser.gff3  train@10.0.152.172:/home/train/Annotation_workshop/WebApollo/Minos/${user_run}.ARATH3702_EIv1.0.release.browser.gff3
 ...
 ...(after entering the password, you should see similar as below)
 ...

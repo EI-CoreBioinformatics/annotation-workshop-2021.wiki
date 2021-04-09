@@ -11,17 +11,20 @@
 
 # Prepare files for loading to the Web Apollo browser
 
-**Before you begin**:
+## Before you begin
 
-For both Mikado and Minos commands below, please make sure we change **user=ga1** to your username. For example, if your username is **ga25**, please change **user=ga1** to **user=ga25** for both commands.
+For both Mikado and Minos commands below, please make sure we change **user_run=ga1_run1** to your username and a new run name for each run you carry out. 
+
+For example, if your username is **ga25** and the run is **run3**, please change **user_run=ga1_run1** to **user_run=ga25_run3** for both commands.
 
 Password will be provided during the training session.
 
 ## Mikado output
-```
+```console
 # From your Mikado output directory
+
 cd mikado_output
-user=ga1 && scp mikado.loci.gff3 train@10.0.152.172:/home/train/Annotation_workshop/WebApollo/Mikado/${user}.mikado.loci.gff3
+user_run=ga1_run1 && scp mikado.loci.gff3 train@10.0.152.172:/home/train/Annotation_workshop/WebApollo/Mikado/${user}.mikado.loci.gff3
 ...
 ...(after entering the password, you should see similar as below)
 ...
@@ -30,10 +33,11 @@ mikado.loci.gff3                                100%  327KB 326.9KB/s   00:00
 ```
 
 ## Minos output
-```
+```console
 # From your Minos output directory
+
 cd minos_output/results
-user=ga1 && scp ARATH3702_EIv1.0.release.browser.gff3  train@10.0.152.172:/home/train/Annotation_workshop/WebApollo/Minos/${user}.ARATH3702_EIv1.0.release.browser.gff3
+user_run=ga1_run1 && scp ARATH3702_EIv1.0.release.browser.gff3  train@10.0.152.172:/home/train/Annotation_workshop/WebApollo/Minos/${user}.ARATH3702_EIv1.0.release.browser.gff3
 ...
 ...(after entering the password, you should see similar as below)
 ...

@@ -109,6 +109,7 @@ list_ALL_models.txt list_B_models.txt  list_C_models.txt
 
 **NOTE** change the output name for minos configure and minos run -o
 
+Run mikado compare see step 5
 **Does the "Transcript level (>=80% base F1)" sn, pr and f1 improve?**
 
 ## 8. Try rerunning the pipeline i.e. step 1 and 2 with an alternative external metrics file `--external-metrics`
@@ -123,7 +124,38 @@ or copy the file and try your own adjustments
 
 e.g. for the RNA-Seq reads try changing _xx to _rf (stranded data) and changing the multiplier from 0.2 to 1 
 
-## 9.   
+## 9. Try rerunning the pipeline i.e. step 1 and 2 with an alternative mikado configuration file `--external`
+
+see files under
+
+Minos/Chr3-1065466-1464870/
+
+external_alternative_1.yaml
+
+## 10. Try rerunning just from the pick stage
+
+Enter the Minos run directory (https://opensource.com/article/19/3/getting-started-vim)
+```console
+cd My_Minos_run
+```
+Edit the mikado scoring file
+```console
+vim minos_run.scoring.yaml
+```
+e.g. try making the requirements section more lenient
+
+Return to the /Minos/Chr3-1065466-1464870 directory
+
+```console
+cd ../..
+```
+
+Run minos run with ``` --rerun-from pick```
+
+```console
+minos run --no_drmaa --scheduler NONE --mikado-container /ei/software/cb/mikado/2.2.0/x86_64/mikado-2.2.0.simg \
+    -o My_Minos_run --rerun-from pick > minos.run.My_minos_run.log 2>&1 &
+```
 
 ## B) Slow run (completes in under 14 minutes):
 

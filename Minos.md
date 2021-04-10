@@ -134,11 +134,11 @@ external_alternative_1.yaml
 
 ## 10. Try rerunning just from the pick stage
 
-Enter the Minos run directory (https://opensource.com/article/19/3/getting-started-vim)
+Enter the Minos run directory
 ```console
 cd My_Minos_run
 ```
-Edit the mikado scoring file
+Edit the mikado scoring file (https://opensource.com/article/19/3/getting-started-vim)
 ```console
 vim minos_run.scoring.yaml
 ```

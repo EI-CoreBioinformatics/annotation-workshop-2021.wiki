@@ -76,8 +76,8 @@ Intron mean size (bp)              157.05
 ## 5. Run mikado compare to to see how well the MINOS models match the reference annotation
 
 ```console
- mikado compare -r ../../Inputs/Ref_Annotation/Athaliana_447_Araport11.gene_exons.regionA.gtf -p ARATH3702_EIv1.0.release.gff3 -o mikado_compare.mi
-nos
+ mikado compare -r ../../Inputs/Ref_Annotation/Athaliana_447_Araport11.gene_exons.regionA.gtf \
+    -p ARATH3702_EIv1.0.release.gff3 -o mikado_compare.minos
 ```
 ```
 221 reference RNAs in 122 genes
@@ -111,7 +111,7 @@ list_ALL_models.txt list_B_models.txt  list_C_models.txt
 
 **Does the "Transcript level (>=80% base F1)" sn, pr and f1 improve?**
 
-## 8. Try rerunning the pipeline i.e. step 1 and 2 with an alternative external metrics file
+## 8. Try rerunning the pipeline i.e. step 1 and 2 with an alternative external metrics file `--external-metrics`
 
 see files under
 

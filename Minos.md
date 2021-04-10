@@ -156,7 +156,7 @@ Run minos run with ``` --rerun-from pick```
 minos run --no_drmaa --scheduler NONE --mikado-container /ei/software/cb/mikado/2.2.0/x86_64/mikado-2.2.0.simg \
     -o My_Minos_run --rerun-from pick > minos.run.My_minos_run.log 2>&1 &
 ```
-This will just rerun the pick stage and will only take 30 seconds. Under ```My_Minos_run you``` will know have an ```archives``` folder with the original results. The new results will be found under My_Minos_run/results
+This will just rerun the pick stage and will only take 30 seconds. Under ```My_Minos_run``` you will know have an ```archives``` folder with the original results. The new results will be found under My_Minos_run/results
 
 ## B) Slow run (completes in under 14 minutes):
 

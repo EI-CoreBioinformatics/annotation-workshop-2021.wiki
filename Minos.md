@@ -119,7 +119,7 @@ Minos/Chr3-1065466-1464870/External_metrics
 
 external_metrics_workshop_alternative_1.txt (increases the weight for protein evidence)  external_metrics_workshop_alternative_2.txt (+ increases the not_fragmentary_min_value for protein alignments)
 
-
+or copy the file and try your own adjustments  
 
 ## B) Slow run (completes in under 14 minutes):
 

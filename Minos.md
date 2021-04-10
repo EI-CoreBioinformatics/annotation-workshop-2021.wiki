@@ -1,10 +1,10 @@
 # Minos commands
 
-## 1. Quick run (completes in under 3 minutes):
+## A) Quick Minos run without BUSCO
 
 ## Commands
 
-## Minos configure command:
+## 1. Minos configure command:
 
 ```console
 minos configure -f --mikado-container /ei/software/cb/mikado/2.2.0/x86_64/mikado-2.2.0.simg -o My_Minos_run \
@@ -15,14 +15,24 @@ minos configure -f --mikado-container /ei/software/cb/mikado/2.2.0/x86_64/mikado
 ```
 
 
-## Minos run command:
+## 2. Minos run command (completes in under 3 minutes):
 ```console
 minos run --no_drmaa --scheduler NONE --mikado-container /ei/software/cb/mikado/2.2.0/x86_64/mikado-2.2.0.simg \
-    -o My_Minos_run > minos.run.My_minos_run.log 2>&1
+    -o My_Minos_run > minos.run.My_minos_run.log 2>&1 &
+```
+## 3. Track progress of the Minos job
+```console
+tail -f minos.run.My_minos_run.log |grep "^rule\|done"
+```
+NOTE Control+C to exit
+
+## 4. Review output files
+```console
+cd My_Minos_run/results
+ls -ltr
 ```
 
-
-## 2. Slow run (completes in under 14 minutes):
+## B) Slow run (completes in under 14 minutes):
 
 ## Commands with BUSCO
 
@@ -43,3 +53,12 @@ minos configure -f --mikado-container /ei/software/cb/mikado/2.2.0/x86_64/mikado
 minos run --no_drmaa --scheduler NONE --mikado-container /ei/software/cb/mikado/2.2.0/x86_64/mikado-2.2.0.simg \
     -o My_Minos_run_with_busco > minos.run.My_Minos_run_with_busco.log 2>&1
 ```
+- *release.gff3 = GFF3 file of selected genes
+- *release.gff3.biotype_conf.summary = summary of gene and transcripts counts for each biotype/confidence classification
+- *release.gff3.mikado_stats.txt.summary = summary gene model stats
+- *release.collapsed_metrics.summary.tsv = summary of the overall evidence support for gene models in the gene set
+- *release.gff3.final_table.tsv = Basic information for each gene model
+- *release.gff3.cds.fasta, *release.gff3.cdna.fasta, *release.gff3.pep.fasta = fasta files for CDS, cDNA and proteins
+- *release.metrics_oddities.tsv = summary of number of models with selected (odd) characteristics
+- *release.busco_final_table.tsv = busco results for input gene sets and the final selected models
+

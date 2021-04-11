@@ -1,3 +1,5 @@
+# [Mikado documentation](https://mikado.readthedocs.io/en/stable/)
+
 ## 1 Run mikado configure to generate the configuration and scoring files
 `mikado configure --full --list list.txt --reference Inputs/Assembly/Athaliana_447_TAIR10.Chr3.fa --junctions Inputs/Junctions/portcullis.pass.junctions.regionA.bed -bt Inputs/Homology/selected_species.fa --scoring plant.yaml --copy-scoring plant.yaml configuration.toml`
 

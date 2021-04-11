@@ -1,4 +1,4 @@
-# Minos commands
+# [Minos](https://github.com/EI-CoreBioinformatics/minos) commands
 
 ## A) Quick Minos run without BUSCO
 

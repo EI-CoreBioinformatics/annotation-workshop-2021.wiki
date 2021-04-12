@@ -105,7 +105,9 @@ see files under
 
 Minos/Chr3-1065466-1464870/Input_list
 
+```bash
 list_ALL_models.txt list_B_models.txt  list_C_models.txt
+```
 
 **NOTE** change the output name for minos configure and minos run -o
 
@@ -129,8 +131,9 @@ e.g. for the RNA-Seq reads try changing _xx to _rf (stranded data) and changing 
 see files under
 
 Minos/Chr3-1065466-1464870/
-
+```bash
 external_alternative_1.yaml
+```
 
 ## 10. Try rerunning just from the pick stage
 

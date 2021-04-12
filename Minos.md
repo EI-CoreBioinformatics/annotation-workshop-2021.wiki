@@ -31,8 +31,8 @@ NOTE Control+C to exit
 cd My_Minos_run/results
 ls -ltr
 ```
-- *release.gff3 = GFF3 file of selected genes
-- *release.gff3.biotype_conf.summary = summary of gene and transcripts counts for each biotype/confidence classification
+- `*release.gff3` = GFF3 file of selected genes
+- `*release.gff3.biotype_conf.summary` = summary of gene and transcripts counts for each biotype/confidence classification
 ```
 -------------------  ----------  ----  ----------
 Biotype              Confidence  Gene  Transcript
@@ -42,7 +42,7 @@ predicted_gene       Low         2     2
 Total                127         189
 -------------------  ----------  ----  ----------
 ```
-- *release.gff3.mikado_stats.txt.summary = summary gene model stats
+- `*release.gff3.mikado_stats.txt.summary` = summary gene model stats
 ```
 --------------------------------  -------
 Number of genes                    127
@@ -67,13 +67,13 @@ Intron mean size (bp)              157.05
 3'UTR mean size (bp)               306.32
 --------------------------------  -------
 ```
-- *release.collapsed_metrics.summary.tsv = summary of the overall evidence support for gene models in the gene set
-- *release.gff3.final_table.tsv = Basic information for each gene model
-- *release.gff3.cds.fasta, *release.gff3.cdna.fasta, *release.gff3.pep.fasta = fasta files for CDS, cDNA and proteins
-- *release.metrics_oddities.tsv = summary of number of models with selected (odd) characteristics
-- *release.busco_final_table.tsv = busco results for input gene sets and the final selected models
+- `*release.collapsed_metrics.summary.tsv` = summary of the overall evidence support for gene models in the gene set
+- `*release.gff3.final_table.tsv` = Basic information for each gene model
+- `*release.gff3.cds.fasta`, `*release.gff3.cdna.fasta`, `*release.gff3.pep.fasta` = fasta files for CDS, cDNA and proteins
+- `*release.metrics_oddities.tsv` = summary of number of models with selected (odd) characteristics
+- `*release.busco_final_table.tsv` = busco results for input gene sets and the final selected models
 
-## 5. Run mikado compare to to see how well the MINOS models match the reference annotation
+## 5. Run mikado compare to see how well the Minos models match the reference annotation
 
 ```console
  mikado compare -r ../../Inputs/Ref_Annotation/Athaliana_447_Araport11.gene_exons.regionA.gtf \
@@ -98,18 +98,18 @@ Intron mean size (bp)              157.05
         Gene level (>=95% base F1): 45.90  44.09  44.98
         Gene level (>=80% base F1): 81.15  77.95  79.52
 ```
-## 6. How do the Mikado compare results for MINOS compare against the EVM-Mikado results?
+## 6. How do the Mikado compare results for Minos compare against the EVM-Mikado results?
 ## 7. Try rerunning the pipeline i.e. step 1 and 2 using an alternative set of input models
 
 see files under 
 
-Minos/Chr3-1065466-1464870/Input_list
+`Minos/Chr3-1065466-1464870/Input_list`
 
 ```bash
 list_ALL_models.txt list_B_models.txt  list_C_models.txt
 ```
 
-**NOTE** change the output name for minos configure and minos run -o
+**NOTE** change the output name for `minos configure -o` and `minos run -o`
 
 Run mikado compare see step 5
 **Does the "Transcript level (>=80% base F1)" sn, pr and f1 improve?**
@@ -118,19 +118,22 @@ Run mikado compare see step 5
 
 see files under
 
-Minos/Chr3-1065466-1464870/External_metrics
+```Minos/Chr3-1065466-1464870/External_metrics```
 
-external_metrics_workshop_alternative_1.txt (increases the multiplier for protein evidence)  external_metrics_workshop_alternative_2.txt (+ increases the not_fragmentary_min_value for protein alignments)
-
+```
+external_metrics_workshop_alternative_1.txt (increases the multiplier for protein evidence)
+external_metrics_workshop_alternative_2.txt (+ increases the not_fragmentary_min_value for protein alignments)
+```
 or copy the file and try your own adjustments
 
-e.g. for the RNA-Seq reads try changing _xx to _rf (stranded data) and changing the multiplier from 0.2 to 1 
+e.g. for the RNA-Seq reads try changing `_xx` to `_rf` (stranded data) and changing the multiplier from `0.2` to `1` 
 
 ## 9. Try rerunning the pipeline i.e. step 1 and 2 with an alternative mikado configuration file `--external`
 
 see files under
 
-Minos/Chr3-1065466-1464870/
+`Minos/Chr3-1065466-1464870/`
+
 ```bash
 external_alternative_1.yaml
 ```
@@ -147,19 +150,19 @@ vim minos_run.scoring.yaml
 ```
 e.g. try making the requirements section more lenient
 
-Return to the /Minos/Chr3-1065466-1464870 directory
+Return to the `Minos/Chr3-1065466-1464870` directory
 
 ```console
 cd ../..
 ```
 
-Run minos run with ``` --rerun-from pick```
+Run Minos run with `--rerun-from pick`
 
 ```console
 minos run --no_drmaa --scheduler NONE --mikado-container /ei/software/cb/mikado/2.2.0/x86_64/mikado-2.2.0.simg \
     -o My_Minos_run --rerun-from pick > minos.run.My_minos_run.log 2>&1 &
 ```
-This will just rerun the pick stage and will only take 30 seconds. Under ```My_Minos_run``` you will know have an ```archives``` folder with the original results. The new results will be found under My_Minos_run/results
+This will just rerun the pick stage and will only take 30 seconds. Under `My_Minos_run` you will now have an `archives` folder with the original results. The new results will be found under `My_Minos_run/results`
 
 ## B) Slow run (completes in under 14 minutes):
 

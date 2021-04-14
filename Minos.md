@@ -132,7 +132,7 @@ e.g. for the RNA-Seq reads try changing `_xx` to `_rf` (stranded data) and chang
 
 see files under
 
-`Minos/Chr3-1065466-1464870/`
+`Minos/Chr3-1065466-1464870/Config_mikado/`
 
 ```bash
 external_alternative_1.yaml

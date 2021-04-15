@@ -7,22 +7,23 @@
 ## 1. Minos configure command:
 
 ```console
-minos configure --mikado-container /ei/software/cb/mikado/2.2.0/x86_64/mikado-2.2.0.simg -o My_Minos_run \
-    --external-metrics External_metrics/external_metrics_workshop.txt --external Config_mikado/external.yaml \
-    --genus-identifier ARATH3702 --annotation-version EIv1.0 --use-tpm-for-picking --use-diamond \
-    Input_list/list_A_models.txt Config_mikado/scoring_template_v1.7.yaml \
-    Inputs/Reference/Athaliana_447_TAIR10_Chr3_clean.fa > minos.configure.My_minos_run.log 2>&1
+minos configure --mikado-container /ei/software/cb/mikado/2.2.0/x86_64/mikado-2.2.0.simg -o My_Minos_run --external-metrics External_metrics/external_metrics_workshop.txt --external Config_mikado/external.yaml --genus-identifier ARATH3702 --annotation-version EIv1.0 --use-tpm-for-picking --use-diamond Input_list/list_A_models.txt Config_mikado/scoring_template_v1.7.yaml Inputs/Reference/Athaliana_447_TAIR10_Chr3_clean.fa > minos.configure.My_minos_run.log 2>&1
+
+
 ```
 
 
 ## 2. Minos run command (completes in under 3 minutes):
 ```console
-minos run --no_drmaa --scheduler NONE --mikado-container /ei/software/cb/mikado/2.2.0/x86_64/mikado-2.2.0.simg \
-    -o My_Minos_run > minos.run.My_minos_run.log 2>&1 &
+minos run --no_drmaa --scheduler NONE --mikado-container /ei/software/cb/mikado/2.2.0/x86_64/mikado-2.2.0.simg -o My_Minos_run > minos.run.My_minos_run.log 2>&1 &
+
+
 ```
 ## 3. Track progress of the Minos job
 ```console
 tail -f minos.run.My_minos_run.log |grep "^rule\|done"
+
+
 ```
 NOTE Control+C to exit
 
@@ -76,8 +77,9 @@ Intron mean size (bp)              157.05
 ## 5. Run mikado compare to see how well the Minos models match the reference annotation
 
 ```console
- mikado compare -r ../../Inputs/Ref_Annotation/Athaliana_447_Araport11.gene_exons.regionA.gtf \
-    -p ARATH3702_EIv1.0.release.gff3 -o mikado_compare.minos
+mikado compare -r ../../Inputs/Ref_Annotation/Athaliana_447_Araport11.gene_exons.regionA.gtf -p ARATH3702_EIv1.0.release.gff3 -o mikado_compare.minos
+
+
 ```
 ```
 221 reference RNAs in 122 genes
@@ -159,8 +161,9 @@ cd ../..
 Run Minos run with `--rerun-from pick`
 
 ```console
-minos run --no_drmaa --scheduler NONE --mikado-container /ei/software/cb/mikado/2.2.0/x86_64/mikado-2.2.0.simg \
-    -o My_Minos_run --rerun-from pick > minos.run.My_minos_run.log 2>&1 &
+minos run --no_drmaa --scheduler NONE --mikado-container /ei/software/cb/mikado/2.2.0/x86_64/mikado-2.2.0.simg -o My_Minos_run --rerun-from pick > minos.run.My_minos_run.log 2>&1 &
+
+
 ```
 This will just rerun the pick stage and will only take 30 seconds. Under `My_Minos_run` you will now have an `archives` folder with the original results. The new results will be found under `My_Minos_run/results`
 
@@ -171,17 +174,15 @@ This will just rerun the pick stage and will only take 30 seconds. Under `My_Min
 ## Minos configure command:
 
 ```console
-minos configure -f --mikado-container /ei/software/cb/mikado/2.2.0/x86_64/mikado-2.2.0.simg --busco-level p \
-    --busco-lineage /home/train/data/brassicales_odb10 --busco-genome-run Inputs/Busco -o My_Minos_run_with_busco \
-    --external-metrics External_metrics/external_metrics_workshop.txt --external Config_mikado/external.yaml \
-    --genus-identifier ARATH3702 --annotation-version EIv1.0 --use-tpm-for-picking --use-diamond \
-    Input_list/list_ALL_models.txt Config_mikado/scoring_template_v1.7.yaml \
-    Inputs/Reference/Athaliana_447_TAIR10_Chr3_clean.fa > minos.configure.My_Minos_run_with_busco.log 2>&1
+minos configure -f --mikado-container /ei/software/cb/mikado/2.2.0/x86_64/mikado-2.2.0.simg --busco-level p --busco-lineage /home/train/data/brassicales_odb10 --busco-genome-run Inputs/Busco -o My_Minos_run_with_busco --external-metrics External_metrics/external_metrics_workshop.txt --external Config_mikado/external.yaml --genus-identifier ARATH3702 --annotation-version EIv1.0 --use-tpm-for-picking --use-diamond Input_list/list_ALL_models.txt Config_mikado/scoring_template_v1.7.yaml Inputs/Reference/Athaliana_447_TAIR10_Chr3_clean.fa > minos.configure.My_Minos_run_with_busco.log 2>&1
+
+
 ```
 
 ## Minos run command:
 ```console
-minos run --no_drmaa --scheduler NONE --mikado-container /ei/software/cb/mikado/2.2.0/x86_64/mikado-2.2.0.simg \
-    -o My_Minos_run_with_busco > minos.run.My_Minos_run_with_busco.log 2>&1
+minos run --no_drmaa --scheduler NONE --mikado-container /ei/software/cb/mikado/2.2.0/x86_64/mikado-2.2.0.simg -o My_Minos_run_with_busco > minos.run.My_Minos_run_with_busco.log 2>&1
+
+
 ```
 

@@ -1,32 +1,66 @@
 # [Mikado documentation](https://mikado.readthedocs.io/en/stable/)
 
 ## 1 Run mikado configure to generate the configuration and scoring files
-`mikado configure --full --list list.txt --reference Inputs/Assembly/Athaliana_447_TAIR10.Chr3.fa --junctions Inputs/Junctions/portcullis.pass.junctions.regionA.bed -bt Inputs/Homology/selected_species.fa --scoring plant.yaml --copy-scoring plant.yaml configuration.toml`
+```console
+mikado configure --full --list list.txt --reference Inputs/Assembly/Athaliana_447_TAIR10.Chr3.fa --junctions Inputs/Junctions/portcullis.pass.junctions.regionA.bed -bt Inputs/Homology/selected_species.fa --scoring plant.yaml --copy-scoring plant.yaml configuration.toml
+
+
+```
 
 ## 2 Run mikado prepare to remove redundacy, fix or remove problematic transcripts and extract the transcript sequences
-`mikado prepare -p 1 --json-conf configuration.toml`
+```console
+mikado prepare -p 1 --json-conf configuration.toml
+
+
+```
 
 ## 3 Run prodigal to call ORFs
-`prodigal -g 1 -f gff -i mikado_prepared.fasta -o mikado_prepared.cds.gff`
+```console
+prodigal -g 1 -f gff -i mikado_prepared.fasta -o mikado_prepared.cds.gff
+
+
+```
 
 ## 4 Run diamond for homology scores
-`diamond blastx --threads 1 -q mikado_prepared.fasta -d Homology/selected_species -o mikado_prepared_matches.tsv --outfmt 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore ppos btop`
+```console
+diamond blastx --threads 1 -q mikado_prepared.fasta -d Homology/selected_species -o mikado_prepared_matches.tsv --outfmt 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore ppos btop
+
+
+```
 
 ## 5 Run mikado serialise to load ORFs, homology hits and junctions to the database
-`mikado serialise -p 1 --tsv mikado_prepared_matches.tsv --orfs mikado_prepared.cds.gff --json-conf configuration.toml`
+```console
+mikado serialise -p 1 --tsv mikado_prepared_matches.tsv --orfs mikado_prepared.cds.gff --json-conf configuration.toml
+
+
+```
 
 ## 6 Run mikado pick to identify gene loic and select the best transcripts
-`mikado pick -p 1 --subloci-out mikado.subloci.gff3 --monoloci-out mikado.monoloci.gff3 --output-dir MyOutput --json-conf configuration.toml`
+```console
+mikado pick -p 1 --subloci-out mikado.subloci.gff3 --monoloci-out mikado.monoloci.gff3 --output-dir MyOutput --json-conf configuration.toml
+
+
+```
 
 ## 7 Run mikado compare to compare our selected mikado pick transcripts to the reference genemodels
-`mikado compare -r Athaliana_447_Araport11.gene_exons.regionA.gtf -p MyOutput/mikado.loci.gff3`
+```console
+mikado compare -r Athaliana_447_Araport11.gene_exons.regionA.gtf -p MyOutput/mikado.loci.gff3
+
+
+```
 
 ## 8 Run mikado util stats to generate the gene stats for the mikado genemodels and the reference genemodels
-```bash
+```console
 mikado util stats MyOutput/mikado.loci.gff3 mikado.loci.gff3.stats
 mikado util stats Athaliana_447_Araport11.gene_exons.regionA.gtf Athaliana_447_Araport11.gene_exons.regionA.gtf.stats
 mikado util stats Athaliana_447_Araport11.gene_exons.regionA.gtf Athaliana_447_Araport11.gene_exons.regionA.gtf.stats
+
+
 ```
 
 ## 9 Side by side comparison of the stats
-`paste <(cut -f1,2,3 Athaliana_447_Araport11.gene_exons.regionA.gtf.stats |sed  "1i Reference\t") <(cut -f2,3 mikado.loci.gff3.stats |sed  "1i Mikado") |tabulate -1 -s '\t' -f grid |tee Reference_and_Mikado.stats`
+```console
+paste <(cut -f1,2,3 Athaliana_447_Araport11.gene_exons.regionA.gtf.stats |sed  "1i Reference\t") <(cut -f2,3 mikado.loci.gff3.stats |sed  "1i Mikado") |tabulate -1 -s '\t' -f grid |tee Reference_and_Mikado.stats
+
+
+```

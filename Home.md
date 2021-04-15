@@ -13,3 +13,5 @@ Test data download location: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo
 [Annotation Web Apollo browser](https://github.com/EI-CoreBioinformatics/annotation-workshop-2021/wiki/Annotation-Web-Apollo-browser)
 
 [Workshop data locations](https://github.com/EI-CoreBioinformatics/annotation-workshop-2021/wiki/Guacamole-data-locations)
+
+[Guacamole tips](https://github.com/EI-CoreBioinformatics/annotation-workshop-2021/wiki/Guacamole-tips)

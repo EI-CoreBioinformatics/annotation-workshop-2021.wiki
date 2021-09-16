@@ -7,7 +7,7 @@ mikado configure --full --list list.txt --reference Inputs/Assembly/Athaliana_44
 
 ```
 
-## 2 Run mikado prepare to remove redundacy, fix or remove problematic transcripts and extract the transcript sequences
+## 2 Run mikado prepare to remove redundancy, fix or remove problematic transcripts and extract the transcript sequences
 ```console
 mikado prepare -p 1 --json-conf configuration.toml
 
